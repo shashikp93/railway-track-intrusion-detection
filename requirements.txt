@@ -1,0 +1,38 @@
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+tqdm
+seaborn
+Pillow
+PyYAML
+requests
+scipy
+psutil
+
+** According to the required dependencies you can install the libraries with the related VERSIONS.
+
+torch / torchvision → Core deep learning framework for YOLOv5.
+opencv-python → For video reading, writing, and frame processing.
+numpy → Numerical operations on arrays/matrices.
+pandas → Handling detection logs and results if needed.
+matplotlib → Plotting graphs (optional for debugging). ======== [optional]
+tqdm → Progress bars for YOLOv5 detection/training.
+seaborn → Visualizations (YOLOv5 uses it for training results).
+Pillow → Image processing.
+PyYAML → Parsing YOLOv5 config files.
+requests → For downloading model weights (e.g., yolov5s.pt) automatically.
+scipy → Used internally for some YOLOv5 operations.
+psutil → System resource tracking.
+
+
+#================== Mainly Useful Libraries =================
+
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
