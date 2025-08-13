@@ -23,3 +23,6 @@ This project detects and tracks unauthorized persons trespassing on railway trac
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
+
+2. Place your test videos inside the videos folder
+3. Run the detection script: detection.py
